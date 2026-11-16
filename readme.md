@@ -1,3 +1,5 @@
+Archived, see https://github.com/teng-lin/notebooklm-py/tree/main for replacement
+
 <h1>NotebookLM source automation</h1>
 <a id="readme-top"></a>
 
